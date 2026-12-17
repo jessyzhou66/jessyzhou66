@@ -1,0 +1,255 @@
+{
+  "health": {
+    "ok": true,
+    "value": {
+      "ok": true,
+      "db": "ok",
+      "llm": "mock"
+    }
+  },
+  "login.studentA": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "user": {
+        "id": "u_student_a",
+        "username": "student_a",
+        "role": "student",
+        "name": "小A"
+      }
+    }
+  },
+  "login.parent": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "user": {
+        "id": "u_parent",
+        "username": "parent",
+        "role": "parent",
+        "name": "家长",
+        "students": [
+          {
+            "id": "u_student_a",
+            "name": "小A"
+          },
+          {
+            "id": "u_student_b",
+            "name": "小B"
+          }
+        ]
+      }
+    }
+  },
+  "subjects": {
+    "ok": true,
+    "value": [
+      {
+        "id": "chinese",
+        "name": "语文",
+        "textbook": "人教版",
+        "topics": 3
+      },
+      {
+        "id": "math",
+        "name": "数学",
+        "textbook": "北师大版",
+        "topics": 3
+      },
+      {
+        "id": "english",
+        "name": "英语",
+        "textbook": "深圳2026新版（上海教育出版社）",
+        "topics": 3
+      },
+      {
+        "id": "science",
+        "name": "科学",
+        "textbook": "深圳六年级上册通用",
+        "topics": 3
+      }
+    ]
+  },
+  "quiz.math": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "count": 5,
+      "leaksAnswer": false
+    }
+  },
+  "quiz.submit": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "score": 1,
+      "total": 5,
+      "pointsEarned": 7,
+      "sample": {
+        "questionId": "q_ma_fraction_5",
+        "topicId": "ma_fraction",
+        "stem": "分数乘法中，可以先约分再相乘，结果不变。",
+        "type": "judge",
+        "studentAnswer": "true",
+        "correct": true,
+        "standardAnswer": "true",
+        "analysis": "先约分再相乘可简化计算，且不改变最终结果。",
+        "source": "builtin"
+      }
+    }
+  },
+  "wrongbook.math": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "count": 4
+    }
+  },
+  "review.plan": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "tasks": 4
+    }
+  },
+  "review.complete": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "correct": true
+    }
+  },
+  "progress.studentA": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "practiceCount": 5,
+      "accuracy": 0.2,
+      "weakTopics": [
+        {
+          "topicId": "ma_ratio",
+          "topicName": "比的化简",
+          "attempts": 3,
+          "accuracy": 0
+        }
+      ]
+    }
+  },
+  "parent.overview": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "students": [
+        {
+          "student": {
+            "id": "u_student_a",
+            "name": "小A"
+          },
+          "practiceCount": 5,
+          "accuracy": 0.2,
+          "weakTopics": [
+            {
+              "topicId": "ma_ratio",
+              "topicName": "比的化简",
+              "attempts": 3,
+              "accuracy": 0
+            }
+          ],
+          "points": 10,
+          "badges": []
+        },
+        {
+          "student": {
+            "id": "u_student_b",
+            "name": "小B"
+          },
+          "practiceCount": 0,
+          "accuracy": 0,
+          "weakTopics": [],
+          "points": 0,
+          "badges": []
+        }
+      ]
+    }
+  },
+  "parent.weekly": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "students": [
+        {
+          "student": {
+            "id": "u_student_a",
+            "name": "小A"
+          },
+          "week": "2026-W51",
+          "practiceCount": 5,
+          "accuracy": 0.2,
+          "subjectBreakdown": [
+            {
+              "subjectName": "数学",
+              "practiceCount": 5,
+              "accuracy": 0.2
+            }
+          ],
+          "weakTopics": [
+            {
+              "topicId": "ma_ratio",
+              "topicName": "比的化简",
+              "attempts": 3,
+              "accuracy": 0
+            }
+          ]
+        },
+        {
+          "student": {
+            "id": "u_student_b",
+            "name": "小B"
+          },
+          "week": "2026-W51",
+          "practiceCount": 0,
+          "accuracy": 0,
+          "subjectBreakdown": [],
+          "weakTopics": []
+        }
+      ]
+    }
+  },
+  "tutor.ask.mock": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "source": "mock",
+      "steps": 4
+    }
+  },
+  "rewards": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "points": 10,
+      "badges": [
+        {
+          "name": "初学鸭",
+          "unlocked": false
+        },
+        {
+          "name": "勤学鸭",
+          "unlocked": false
+        },
+        {
+          "name": "博学鸭",
+          "unlocked": false
+        }
+      ]
+    }
+  },
+  "data.clear": {
+    "ok": true,
+    "value": {
+      "status": 200,
+      "practiceCountAfter": 0
+    }
+  },
+  "generatedAt": "2026-12-15T16:46:19.640Z"
+}
